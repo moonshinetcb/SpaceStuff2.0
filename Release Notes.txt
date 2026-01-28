@@ -1,0 +1,21 @@
+﻿Release Notes TEMPLATE
+Note: This is often a .txt file or .md file placed in the root of the project itself.
+﻿
+Game Project: Space Stuff
+Creator: Thomas Brown
+Version: 1.2
+Date: 1/27/26
+
+
+New features
+* ﻿Level 1 is now a maze, with the objective more clear in the game﻿
+﻿
+Fixes
+* ﻿The colors now match the required ZX color palette for the assignment ﻿
+﻿
+Improvements (of existing features)
+* The objective is much more clear
+* Added little stars in the background to make it appear more on theme
+
+
+﻿
